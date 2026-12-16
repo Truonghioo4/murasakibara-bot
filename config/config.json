@@ -1,0 +1,54 @@
+{
+  "policy": "codex-first",
+  "key_file": "./key.json",
+  "effort": "medium",
+  "models": {
+    "codex": "gpt-6.1-terra",
+    "claude": "claude-haiku-5-5",
+    "antigravity": "gemini-4-hydrogen-xhigh"
+  },
+  "providers": [
+    "codex",
+    "claude",
+    "antigravity"
+  ],
+  "default_models": {
+    "codex": "gpt-6.1-sol",
+    "claude": "claude-sonnet-5-5",
+    "antigravity": "gemini-4-hydrogen-xhigh"
+  },
+  "fallback": {
+    "quota": {
+      "statuses": [
+        429
+      ],
+      "codes": [
+        "rate_limit_error",
+        "rate_limit_exceeded",
+        "insufficient_quota",
+        "usage_limit_reached",
+        "credential_quota",
+        "model_cooldown",
+        "resource_exhausted"
+      ]
+    },
+    "unavailable": {
+      "statuses": [
+        503,
+        529
+      ],
+      "codes": [
+        "auth_unavailable",
+        "server_is_overloaded",
+        "overloaded_error",
+        "service_unavailable_error"
+      ]
+    },
+    "exclude_codes": [
+      "credential_busy",
+      "concurrency_limit_exceeded",
+      "connection_limit_exceeded"
+    ]
+  },
+  "router_file": "./router.mjs"
+}

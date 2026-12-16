@@ -1,0 +1,96 @@
+{
+  "enabledPlugins": {
+    "frontend-design@claude-plugins-official": false,
+    "shopify-ai-toolkit@claude-plugins-official": false,
+    "superpowers@claude-plugins-official": false,
+    "frontend-slides@frontend-slides": false,
+    "impeccable@impeccable": false,
+    "openpencil-skill@openpencil-skill": false,
+    "code-review@claude-plugins-official": false
+  },
+  "disableClaudeAiConnectors": true,
+  "deniedMcpServers": [
+    {
+      "serverName": "figma-token"
+    },
+    {
+      "serverName": "openpencil"
+    },
+    {
+      "serverName": "penpot"
+    },
+    {
+      "serverName": "stitch"
+    },
+    {
+      "serverName": "bot-brain"
+    },
+    {
+      "serverName": "bot-brain-misty"
+    },
+    {
+      "serverName": "bot-brain-quikfix"
+    }
+  ],
+  "skillOverrides": {
+    "banner-design": "off",
+    "brand": "off",
+    "design": "off",
+    "design-system": "off",
+    "penpot-uiux-design": "off",
+    "slides": "off",
+    "ui-styling": "off",
+    "ui-ux-pro-max": "off",
+    "orca-computer-use": "off",
+    "anthropic-skills:docx": "off",
+    "anthropic-skills:pptx": "off",
+    "anthropic-skills:xlsx": "off",
+    "anthropic-skills:pdf": "off",
+    "anthropic-skills:docs": "off",
+    "anthropic-skills:google-workspace": "off",
+    "anthropic-skills:built-in-browser": "off",
+    "anthropic-skills:chrome-browser": "off",
+    "anthropic-skills:computer-use": "off",
+    "anthropic-skills:deep-research": "off",
+    "anthropic-skills:import-memory": "off",
+    "anthropic-skills:morning": "off",
+    "anthropic-skills:skill-creator": "off",
+    "figma:figma-3d-transforms": "off",
+    "figma:figma-code-connect": "off",
+    "figma:figma-code-workflows": "off",
+    "figma:figma-create-new-file": "off",
+    "figma:figma-design-to-code": "off",
+    "figma:figma-generate-design": "off",
+    "figma:figma-generate-diagram": "off",
+    "figma:figma-generate-library": "off",
+    "figma:figma-generative-plugins": "off",
+    "figma:figma-implement-motion": "off",
+    "figma:figma-shaders": "off",
+    "figma:figma-spec": "off",
+    "figma:figma-swiftui": "off",
+    "figma:figma-use": "off",
+    "figma:figma-use-figjam": "off",
+    "figma:figma-use-motion": "off",
+    "figma:figma-use-slides": "off",
+    "cowork-plugin-management:cowork-plugin-customizer": "off",
+    "cowork-plugin-management:create-cowork-plugin": "off"
+  },
+  "permissions": {
+    "deny": [
+      "Bash(orca orchestration worker-start *)",
+      "Bash(*flow-bot-worker.py*)",
+      "Bash(orca agent launch *)",
+      "Bash(orca worktree create *--agent*)"
+    ]
+  },
+  "claudeMdExcludes": [
+    "**/orca/workspaces/**/CLAUDE.md",
+    "**/orca/workspaces/**/CLAUDE.local.md",
+    "**/orca/workspaces/**/AGENTS.md",
+    "**/orca/workspaces/**/.claude/rules/**"
+  ],
+  "autoCompactWindow": 800000,
+  "env": {
+    "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "800000"
+  }
+}
