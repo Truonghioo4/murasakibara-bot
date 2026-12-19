@@ -50,7 +50,7 @@ Then scan the part for candidates (from `retro`, mattpocock/skills), most severe
 ## Proposals
 - Proposal-only, never edited by me: SOUL; this skill (identical in all six bots); owner-maintained skills
   (`writing-ba-docs`, `playwright`, `run-app`, `deploy`, any skill with a `Source:`/`Nguồn:` line); scripts other
-  bots call (`ws_read.py`, `run-app/scripts/`); Midorima's `check-grading` `## Check` format; Aomine's
+  bots call (`run-app/scripts/`); Midorima's `check-grading` `## Check` format; Aomine's
   `dev-rules` and `code-style` content that Akashi and Midorima rely on (rules, Messages, `reference.md`, `tests.md`).
 - Append to my own `memory/journal/soul-proposals.md`, in Vietnamese: `## <date> · <ticket/part> · <file>`, then the diff,
   the reason, the numbers. Never send a proposal as a message; the coordinator reads all six files and asks the owner.
