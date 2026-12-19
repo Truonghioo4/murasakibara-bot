@@ -30,3 +30,7 @@ node_modules/
 /specs/
 /od/THU-NGHIEM.md
 /od/*/ref/*.png
+
+# Orca creates the skill links per machine when the bot is registered
+/.agents/skills
+/.claude/skills
